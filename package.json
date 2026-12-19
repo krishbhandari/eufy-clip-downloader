@@ -1,0 +1,19 @@
+{
+  "name": "eufy-clip-downloader",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Downloads Eufy event clips from a HomeBase 3 as MP4 files, so they can be processed automatically.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.5.0"
+  },
+  "scripts": {
+    "setup": "node download-clips.mjs --setup",
+    "list-cameras": "node download-clips.mjs --list-cameras",
+    "download": "node download-clips.mjs"
+  },
+  "dependencies": {
+    "@mega-yfue/eufy-sdk": "0.6.0",
+    "ffmpeg-static": "5.2.0"
+  }
+}

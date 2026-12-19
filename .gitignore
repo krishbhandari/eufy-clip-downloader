@@ -1,0 +1,7 @@
+node_modules/
+runtime/
+data/
+.node-path
+*.zip
+.DS_Store
+*.log
